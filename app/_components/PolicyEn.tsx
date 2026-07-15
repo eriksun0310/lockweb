@@ -1,9 +1,9 @@
 import styles from "../policy.module.css";
 
-// TODO: 替換 — 開發者或公司名稱 (developer / company name)
-const DEVELOPER = "[TODO: 開發者或公司名稱]";
-// TODO: 替換 — 聯絡 email (contact email)
-const CONTACT_EMAIL = "[TODO: 你的聯絡 email]";
+const DEVELOPER = "ptalk";
+const CONTACT_EMAIL = "connect.ptalk@gmail.com";
+const THREADS_HANDLE = "@ptalk.design";
+const THREADS_URL = "https://www.threads.net/@ptalk.design";
 // 生效日期 (effective date)
 const EFFECTIVE_DATE = "2026-07-15";
 
@@ -139,8 +139,16 @@ export default function PolicyEn() {
           If you have any questions about this Privacy Policy, please contact us:
         </p>
         <ul>
-          <li>Developer / Company: {DEVELOPER}</li>
-          <li>Email: {CONTACT_EMAIL}</li>
+          <li>Developer: {DEVELOPER}</li>
+          <li>
+            Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          </li>
+          <li>
+            Threads:{" "}
+            <a href={THREADS_URL} target="_blank" rel="noopener noreferrer">
+              {THREADS_HANDLE}
+            </a>
+          </li>
         </ul>
       </section>
 
