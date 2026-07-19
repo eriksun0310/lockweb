@@ -10,7 +10,7 @@ const EFFECTIVE_DATE = "2026-07-15";
 export default function PolicyZh() {
   return (
     <>
-      <h1 className={styles.title}>AppLock 隱私權政策</h1>
+      <h1 className={styles.title}>Lock In 隱私權政策</h1>
       <p className={styles.effective}>
         生效日期：<time dateTime={EFFECTIVE_DATE}>2026 年 7 月 15 日</time>
       </p>
@@ -18,21 +18,21 @@ export default function PolicyZh() {
       <section className={styles.section}>
         <h2>1. 前言</h2>
         <p>
-          AppLock 是一款協助你自我約束、專注於「已投入時間」的 iOS
-          應用程式鎖。我們高度重視你的隱私：AppLock
-          採「純本機」運作，沒有後端伺服器，你的所有資料只會留在你自己的裝置上，不會上傳、不會外傳。
+          Lock In 是一款協助你自我約束、專注於「已投入時間」的 iOS
+          應用程式鎖。我們高度重視你的隱私：Lock In
+          採「純本機」運作，沒有自有後端伺服器，你的<strong>鎖定承諾、目標等核心資料</strong>只會留在你自己的裝置上，不會上傳、不會外傳（App 另使用 Firebase 與 AdMob 進行匿名分析與廣告，詳見第 5 節）。
         </p>
       </section>
 
       <section className={styles.section}>
         <h2>2. 我們收集哪些資料</h2>
         <p>
-          <strong>我們不收集任何個人識別資訊。</strong>{" "}
-          AppLock
-          不要求註冊、不需要帳號，也不會收集你的 email、姓名、位置、聯絡人或裝置識別碼。
+          <strong>我們自身不收集任何個人識別資訊。</strong>{" "}
+          Lock In
+          不要求註冊、不需要帳號，我們也不會主動收集你的 email、姓名、位置或聯絡人（第三方 SDK 的資料收集見第 5 節）。
         </p>
         <p>
-          你在使用 AppLock 過程中產生的下列資料，<strong>全部只儲存在你的裝置本機</strong>
+          你在使用 Lock In 過程中產生的下列資料，<strong>全部只儲存在你的裝置本機</strong>
           （透過 iOS 的 AsyncStorage 與 App Group），我們與任何第三方都無法存取：
         </p>
         <ul>
@@ -49,7 +49,7 @@ export default function PolicyZh() {
       <section className={styles.section}>
         <h2>3. Screen Time / FamilyControls 的使用與限制</h2>
         <p>
-          AppLock 透過 Apple 的系統框架 <strong>Screen Time（螢幕使用時間）</strong> 與{" "}
+          Lock In 透過 Apple 的系統框架 <strong>Screen Time（螢幕使用時間）</strong> 與{" "}
           <strong>FamilyControls</strong> 來達成 App
           攔截功能。當你要限制某些 App 時，iOS 會要求你授權，之後由系統的
           Shield 機制在你開啟被鎖 App 時進行攔截。
@@ -58,7 +58,7 @@ export default function PolicyZh() {
           <p>
             <strong>重要的技術限制：</strong>透過這些 Apple
             系統框架，我們取得的是 Apple <strong>加密過的不透明權杖（opaque token）</strong>。
-            這代表在技術上，AppLock 的程式碼<strong>根本無法得知</strong>你選了哪個 App
+            這代表在技術上，Lock In 的程式碼<strong>根本無法得知</strong>你選了哪個 App
             的名稱、bundle id 或 icon，<strong>也無法讀取任何 App 的內容或使用情形</strong>。
             我們能做的僅是請系統攔截你自己選定的項目。
           </p>
@@ -68,8 +68,8 @@ export default function PolicyZh() {
       <section className={styles.section}>
         <h2>4. 資料如何儲存與保護</h2>
         <p>
-          所有資料皆<strong>只儲存在你的裝置本機</strong>，不會上傳到任何伺服器（我們也沒有伺服器）。
-          由於資料僅存在本機，當你在 App 內清除資料，或將 AppLock
+          你在 App 內設定的資料皆<strong>只儲存在你的裝置本機</strong>，不會上傳到我們的伺服器（我們沒有自有伺服器）；第三方 SDK 的資料傳輸見第 5 節。
+          由於這些資料僅存在本機，當你在 App 內清除資料，或將 Lock In
           從裝置上解除安裝時，相關資料即會一併被清除。
         </p>
       </section>
@@ -77,20 +77,48 @@ export default function PolicyZh() {
       <section className={styles.section}>
         <h2>5. 第三方服務</h2>
         <p>
-          <strong>目前 AppLock 不含任何第三方分析或追蹤 SDK。</strong>
+          <strong>本 App 使用下列第三方服務：</strong>
+        </p>
+        <ul>
+          <li>
+            <strong>Firebase Analytics（Google）</strong>：收集匿名的 App
+            使用行為統計（例如功能使用次數、當機資訊），用於了解使用狀況並改善產品。這些資料經彙整後不用於識別你個人身分。
+          </li>
+          <li>
+            <strong>Google AdMob（Google）</strong>：於 App 內顯示廣告。依 iOS 的{" "}
+            <strong>App Tracking Transparency（ATT）</strong> 機制，若你
+            <strong>同意追蹤</strong>，你的裝置識別碼等資料可能用於
+            <strong>個人化廣告</strong>；若你<strong>不同意</strong>，我們僅投放
+            <strong>非個人化廣告</strong>。你可隨時於「設定 → 隱私權與安全性 →
+            追蹤」變更授權。
+          </li>
+        </ul>
+        <p>
+          這兩項服務由 Google 提供，其資料處理適用 Google 的隱私權政策：
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://policies.google.com/privacy
+          </a>
+          。透過這些 SDK
+          傳輸的資料僅限分析與廣告用途，我們不會用它來識別你在 App
+          內設定的鎖定承諾、目標或個人內容——那些資料仍只保存在你的裝置本機（見第
+          2、4 節）。
         </p>
         <p>
-          未來若免費版加入廣告、或提供付費訂閱，付款將透過 <strong>Apple App Store</strong>
+          若未來提供付費訂閱，付款將透過 <strong>Apple App Store</strong>
           處理，付款與信用卡資訊完全由 Apple
-          處理，我們不會接觸到你的付款資料。若我們日後導入任何會影響隱私的第三方服務（例如廣告或訂閱管理），我們會事先更新本政策。
+          處理，我們不會接觸到你的付款資料。若我們日後導入其他會影響隱私的第三方服務，我們會事先更新本政策。
         </p>
       </section>
 
       <section className={styles.section}>
         <h2>6. 兒童隱私</h2>
         <p>
-          AppLock 並非特別針對兒童設計，我們不會刻意收集兒童的個人資料。由於本 App
-          不收集任何個人識別資訊，也不需要帳號，因此不會針對任何年齡層蒐集個資。
+          Lock In 並非特別針對兒童設計，我們不會刻意收集兒童的個人資料。由於本 App
+          本身不收集任何個人識別資訊，也不需要帳號，因此我們不會針對任何年齡層蒐集個資。
         </p>
       </section>
 
@@ -98,7 +126,7 @@ export default function PolicyZh() {
         <h2>7. 你的權利</h2>
         <p>
           因為你的資料只存在你的裝置本機，你隨時可以完全掌控它：你可以在 App
-          內清除資料，或直接將 AppLock 解除安裝，即可刪除全部相關資料。無需聯絡我們、也無需等待處理。
+          內清除資料，或直接將 Lock In 解除安裝，即可刪除全部相關資料。無需聯絡我們、也無需等待處理。
         </p>
       </section>
 
@@ -129,7 +157,7 @@ export default function PolicyZh() {
       </section>
 
       <footer className={styles.footer}>
-        <p>© {DEVELOPER}. AppLock。</p>
+        <p>© {DEVELOPER}. Lock In。</p>
       </footer>
     </>
   );

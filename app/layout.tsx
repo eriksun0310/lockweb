@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AppLock 隱私權政策",
+  title: "Lock In 隱私權政策",
   description:
-    "AppLock 為純本機運作的 iOS 應用程式鎖，不收集任何個人識別資訊、無後端伺服器。本頁說明我們的隱私權政策。",
+    "Lock In 是一款 iOS 應用程式鎖，核心資料採本機運作、無自有後端伺服器；並使用 Firebase 與 AdMob 進行匿名分析與廣告。本頁說明我們的隱私權政策。",
   robots: {
     index: true,
     follow: true,

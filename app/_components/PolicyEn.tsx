@@ -10,7 +10,7 @@ const EFFECTIVE_DATE = "2026-07-15";
 export default function PolicyEn() {
   return (
     <>
-      <h1 className={styles.title}>AppLock Privacy Policy</h1>
+      <h1 className={styles.title}>Lock In Privacy Policy</h1>
       <p className={styles.effective}>
         Effective date: <time dateTime={EFFECTIVE_DATE}>July 15, 2026</time>
       </p>
@@ -18,23 +18,26 @@ export default function PolicyEn() {
       <section className={styles.section}>
         <h2>1. Introduction</h2>
         <p>
-          AppLock is an iOS app lock that helps you hold yourself accountable and
+          Lock In is an iOS app lock that helps you hold yourself accountable and
           stay focused on the time you have already invested. We take your
-          privacy seriously: AppLock runs entirely on your device. There is no
-          backend server, and all of your data stays on your own device — nothing
-          is uploaded or transmitted elsewhere.
+          privacy seriously: Lock In runs on your device with no proprietary
+          backend server, and your <strong>core data such as lock commitments and
+          goals</strong> stays on your own device — it is not uploaded or
+          transmitted elsewhere. (The app additionally uses Firebase and AdMob for
+          anonymous analytics and ads — see Section 5.)
         </p>
       </section>
 
       <section className={styles.section}>
         <h2>2. What Data We Collect</h2>
         <p>
-          <strong>We do not collect any personally identifiable information.</strong>{" "}
-          AppLock has no sign-up and no accounts, and it does not collect your
-          email, name, location, contacts, or device identifiers.
+          <strong>We ourselves do not collect any personally identifiable information.</strong>{" "}
+          Lock In has no sign-up and no accounts, and we do not directly collect
+          your email, name, location, or contacts (for data collected by
+          third-party SDKs, see Section 5).
         </p>
         <p>
-          The following data you create while using AppLock is{" "}
+          The following data you create while using Lock In is{" "}
           <strong>stored only on your device</strong> (via iOS AsyncStorage and an
           App Group). Neither we nor any third party can access it:
         </p>
@@ -56,7 +59,7 @@ export default function PolicyEn() {
       <section className={styles.section}>
         <h2>3. Use and Limits of Screen Time / FamilyControls</h2>
         <p>
-          AppLock uses Apple&apos;s system frameworks{" "}
+          Lock In uses Apple&apos;s system frameworks{" "}
           <strong>Screen Time</strong> and <strong>FamilyControls</strong> to
           intercept apps. When you choose apps to restrict, iOS asks for your
           authorization, and the system&apos;s Shield mechanism then intercepts a
@@ -66,7 +69,7 @@ export default function PolicyEn() {
           <p>
             <strong>Important technical limitation:</strong> Through these Apple
             frameworks, what we receive is an Apple-encrypted{" "}
-            <strong>opaque token</strong>. This means AppLock&apos;s code{" "}
+            <strong>opaque token</strong>. This means Lock In&apos;s code{" "}
             <strong>technically cannot know</strong> which app you selected — not
             its name, bundle id, or icon — and{" "}
             <strong>cannot read any app&apos;s content or usage</strong>. All we
@@ -78,38 +81,68 @@ export default function PolicyEn() {
       <section className={styles.section}>
         <h2>4. How Data Is Stored and Protected</h2>
         <p>
-          All data is <strong>stored only on your device</strong> and is never
-          uploaded to any server (we don&apos;t operate one). Because the data
-          lives only on your device, clearing it inside the app or uninstalling
-          AppLock deletes the associated data along with it.
+          The data you set inside the app is <strong>stored only on your
+          device</strong> and is never uploaded to our servers (we don&apos;t
+          operate a proprietary one); for data transmitted by third-party SDKs,
+          see Section 5. Because this data lives only on your device, clearing it
+          inside the app or uninstalling Lock In deletes the associated data along
+          with it.
         </p>
       </section>
 
       <section className={styles.section}>
         <h2>5. Third-Party Services</h2>
         <p>
-          <strong>
-            AppLock currently contains no third-party analytics or tracking SDKs.
-          </strong>
+          <strong>This app uses the following third-party services:</strong>
+        </p>
+        <ul>
+          <li>
+            <strong>Firebase Analytics (Google):</strong> Collects anonymous,
+            aggregated app-usage statistics (e.g., feature usage counts, crash
+            information) to help us understand how the app is used and improve it.
+            This aggregated data is not used to identify you personally.
+          </li>
+          <li>
+            <strong>Google AdMob (Google):</strong> Displays ads inside the app.
+            Under iOS <strong>App Tracking Transparency (ATT)</strong>, if you{" "}
+            <strong>grant tracking permission</strong>, identifiers such as your
+            device advertising ID may be used for{" "}
+            <strong>personalized ads</strong>; if you <strong>decline</strong>, we
+            serve only <strong>non-personalized ads</strong>. You can change this
+            at any time under Settings → Privacy &amp; Security → Tracking.
+          </li>
+        </ul>
+        <p>
+          Both services are provided by Google, and their data handling is subject
+          to Google&apos;s Privacy Policy:{" "}
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://policies.google.com/privacy
+          </a>
+          . Data transmitted through these SDKs is used only for analytics and
+          advertising — it is never used to identify the lock commitments, goals,
+          or personal content you set inside the app; that data still stays only on
+          your device (see Sections 2 and 4).
         </p>
         <p>
-          If the free version adds advertising in the future, or if we offer a paid
-          subscription, payments will be processed through the{" "}
-          <strong>Apple App Store</strong>. Payment and credit-card information is
-          handled entirely by Apple; we never have access to your payment data.
-          Should we later introduce any privacy-affecting third-party service (such
-          as advertising or subscription management), we will update this policy
-          beforehand.
+          If we offer a paid subscription in the future, payments will be processed
+          through the <strong>Apple App Store</strong>. Payment and credit-card
+          information is handled entirely by Apple; we never have access to your
+          payment data. Should we later introduce any other privacy-affecting
+          third-party service, we will update this policy beforehand.
         </p>
       </section>
 
       <section className={styles.section}>
         <h2>6. Children&apos;s Privacy</h2>
         <p>
-          AppLock is not designed specifically for children, and we do not
-          knowingly collect personal data from children. Because the app collects
-          no personally identifiable information and requires no account, it does
-          not gather personal data from users of any age.
+          Lock In is not designed specifically for children, and we do not
+          knowingly collect personal data from children. Because the app itself
+          collects no personally identifiable information and requires no account,
+          we do not gather personal data from users of any age.
         </p>
       </section>
 
@@ -118,7 +151,7 @@ export default function PolicyEn() {
         <p>
           Because your data exists only on your device, you are always in full
           control of it. You can clear your data inside the app or simply
-          uninstall AppLock to delete all associated data — no need to contact us
+          uninstall Lock In to delete all associated data — no need to contact us
           or wait for processing.
         </p>
       </section>
@@ -153,7 +186,7 @@ export default function PolicyEn() {
       </section>
 
       <footer className={styles.footer}>
-        <p>© {DEVELOPER}. AppLock.</p>
+        <p>© {DEVELOPER}. Lock In.</p>
       </footer>
     </>
   );
